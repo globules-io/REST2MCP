@@ -1,0 +1,17 @@
+{
+  "name": "rest2mcp/rest2mcp",
+  "description": "Expose an allowlisted OAuth2 REST API to AI agents through an MCP server.",
+  "type": "project",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.2",
+    "ext-curl": "*",
+    "ext-json": "*",
+    "ext-openssl": "*",
+    "ext-sodium": "*"
+  },
+  "autoload": {
+    "files": ["src/autoload.php"]
+  },
+  "bin": ["bin/mcp.php"]
+}

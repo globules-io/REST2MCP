@@ -1,0 +1,3 @@
+# Deny the repository root if a vhost points here by mistake.
+# The web root must be the public/ directory.
+Require all denied
